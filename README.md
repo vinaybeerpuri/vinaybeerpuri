@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Vinay 👋
 
-<!--
-**vinaybeerpuri/vinaybeerpuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer (Python)
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- Pustakalaya Library Hub – Library management system
+- AI Interview Coach – AI-based interview practice platform
+- Justy5 – (explain properly)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+Python | Flask/Django | SQL | HTML | CSS | JavaScript
+
+## 📫 Connect with me
+LinkedIn: https://www.linkedin.com/in/vinay-beerpuri
